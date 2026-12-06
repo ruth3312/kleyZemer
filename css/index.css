@@ -1,0 +1,290 @@
+@font-face {
+  font-family: 'Heebo';
+  src: url('heebo/Heebo-Regular.ttf') format('truetype');
+  font-weight:300,400,500,600,700, 800,900;
+
+}
+
+@font-face {
+  font-family: 'Heebo';
+  src: url('./fonts/Heebo-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter';
+  background-color: #ffffff;
+  color: #fcfbfb;
+  line-height: 1.6;
+  direction: rtl;
+}
+
+
+
+/* header- הגדרת רקע לתמונה מתחלפת כל חמש שניות. */
+header{
+
+  color: #ffffff;
+  padding: 20px 5% 0 5%;
+  border-bottom: 4px solid #d90429;
+  
+  /* הגדרות תמונת הרקע והאנימציה */
+  /*מגדיר את פריסת התמונה לכיסוי מלא של השטח. באופן שאינו מורח את התמונה אלא חותך אותך*/
+  background-size: cover;
+  background-position: center;
+  /*שומר שהתמונה לא תוכפל בתצוגה. במקרה שקטנה מהרוחב*/
+  background-repeat: no-repeat;
+  /*שולח לביצוע האנימציה של החלפת התמונות*/
+  /*changbg- הפעולה הרשומה מטה ומגדירה את האנימציה*/
+  /*30s-כל מחזור החלפה מוגדר ל30 שניות*/
+  /*infinite-שומר שלא יעצר אחרי ביצוע אחד אלא יבצי שוב ושוב בצורה אינסופית*/
+  /*ease-in-out-מגדיר את קצה ההחלפה לאיטי ואז מהר יותר ואז שוב איטי. ככה שיעבור נקי ונעים בעין*/
+  animation: changeBg 30s infinite ease-in-out;
+}
+
+/* הגדרת שלבי החלפת התמונות (כל 5 שניות תמונה מתוך מחזור של 30 שניות) */
+@keyframes changeBg {
+  /* תמונה 1 (שניות 0–5) */
+  0%, 13% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(1\).jpg');
+  }
+  /* תמונה 2 (שניות 5–10) */
+  16.6%, 30% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(2\).jpg');
+  }
+  /* תמונה 3 (שניות 10–15) */
+  33.3%, 46.6% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(3\).jpg');
+  }
+  /* תמונה 4 (שניות 15–20) */
+  50%, 63.3% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(4\).jpg');
+  }
+  /* תמונה 5 (שניות 20–25) */
+  66.6%, 80% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(5\).jpg');
+  }
+  /* תמונה 6 (שניות 25–30) */
+  83.3%, 96.6% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(6\).jpg');
+  }
+  /* חזרה חלקה לתמונה 1 בסיום המחזור */
+  100% {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../files/images/background\(1\).jpg');
+  }
+}
+
+/* הכותרת "כלי זמר"*/
+header h1 {
+  font-size: 400%;
+  font-family: 'heebo';
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+/*הכיתוב "הרשת המובילה..."*/
+header p {
+  color: #f9a7a7;
+  font-size: 200%;
+  margin-bottom: 16px;
+}
+
+/* טופס חיפוש */
+header form {
+  display: flex;
+  gap: 8px;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+/*תוית לנגישות. לא מוצגת*/
+header label {
+  display: none; /* מוסתר ויזואלית, נשאר לנגישות */
+}
+
+/*תיבת החיפוש*/
+header input[type="text"] {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/*כפתור השליחה של החיפוש*/
+header button[type="submit"] {
+  background-color: #d90429;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-weight: 700;
+  /*משנה את סמן העכבר ליד מצביעה*/
+  cursor: pointer;
+  /*משנה את צבע הכפתור בהדרגתיות*/
+  transition: background-color 0.2s;
+}
+
+/*משנה את צבע כפתור החיפוש במעבר העכבר עליו*/
+header button[type="submit"]:hover {
+  background-color: #b00321;
+}
+
+/*תפריט ניוט עליון*/
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+
+/*מגדיר גבול שמאלי לכל חלק בתפריט הניוט העליון*/
+nav li {
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 1px 20px;
+}
+
+/*מבטל את הגבול האחרון*/
+nav li:last-child {
+  border-left: none;
+}
+
+/*טקסט בניוט - גיטרות, אודות וכו'*/
+a {
+  display: block;
+  color: #ffffff;
+  /*מוריד את הקו התחתי המאפיין קישורים*/
+  text-decoration: none;
+  font-weight: 600;
+  /*משנה את צבע הטקסט בהדרגתיות*/
+  transition:color 0.2s;
+}
+/*במעבר על האופציות בתפריט הניוט- הטקסט נצבע באדום*/
+a:hover {
+  color: #d90429;
+ 
+}
+
+
+
+
+
+
+
+/* --- תוכן מרכזי (Main) --- */
+main {
+  color: #ffffff;
+  padding: 20px 5% 0 5%;
+  border-bottom: 4px solid #d90429;
+  
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/*  תפריט ניווט כללי */
+main nav {
+  background-color: #1f1f1f;
+  margin: 0 -5.55%; /* פריסה לרוחב מלא */
+  padding: 0 5%;
+}
+
+
+
+
+
+/* --- חלק תחתון (Footer) --- */
+footer {
+  background-color: #111111;
+  color: #cccccc;
+  padding: 40px 5% 20px 5%;
+  margin-top: 50px;
+}
+
+/*כיתוב "מידע ושירות לקוחות"*/
+footer h2 {
+  color: #ffffff;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+/*רשימה אופקית :אודות רשימת סניפים...*/
+footer ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+/*הטקסט "כל הזכויות שמורות*/
+footer p {
+  border-top: 1px solid #2a2a2a;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #888888;
+  text-align: center;
+}
+
+/*תמונות- הגדרות רוחב וגובה*/
+img{
+  width: 50%;
+  height: 50%;
+}
+
+
+.category-cards ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+.category-cards li {
+  position: relative; /* נקודת עיגון לקישור שבתוכו */
+  border-radius: 8px;
+  overflow: hidden;
+  height: 180px;
+}
+
+.category-cards img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.category-cards a {
+  position: absolute;
+  inset: 0; /* ממלא את כל שטח התמונה כך שכל לחיצה על התמונה תפתח את הקישור */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  background-color: rgba(0, 0, 0, 0.45); /* הצללה כהה לקריאות הטקסט */
+  transition: background-color 0.25s ease;
+}
+
+.category-cards a:hover {
+  background-color: rgba(217, 4, 41, 0.75);
+}
