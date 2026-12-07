@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הרשמה לניוזלטר | כלי זמר</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../css/newsletter.css">
+</head>
+<body class="newsletter-page">
+  <header class="site-header">
+    <a class="brand-home" href="../index.html">
+      <h1 class="brand-title">כלי זמר</h1>
+    </a>
+    <p class="brand-subtitle">הרשמה לעדכונים, מבצעים וחדשות עולם המוזיקה</p>
+
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="../index.html">עמוד הבית</a></li>
+        <li class="nav-item"><a class="nav-link" href="guitars.html">גיטרות</a></li>
+        <li class="nav-item"><a class="nav-link" href="keyboards.html">קלידים</a></li>
+        <li class="nav-item"><a class="nav-link" href="newsletter.html">הרשמה לניוזלטר</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">אודות</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="newsletter-main">
+    <section class="form-card">
+      <h2 class="form-heading">הרשמה לניוזלטר</h2>
+      <p class="form-desc">מלאי את הפרטים לקבלת עדכונים ישירות למייל.</p>
+
+      <form class="signup-form" action="newsletter-success.html" method="get">
+        <div class="field-group">
+          <label class="field-label" for="subscriber-name">שם מלא</label>
+          <input class="field-input" id="subscriber-name" name="fullName" type="text" required minlength="2" placeholder="הכניסי שם מלא">
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="subscriber-email">כתובת אימייל</label>
+          <input class="field-input" id="subscriber-email" name="email" type="email" required placeholder="name@example.com">
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="subscriber-phone">טלפון (אופציונלי)</label>
+          <input class="field-input" id="subscriber-phone" name="phone" type="tel" pattern="[0-9\-+ ]{7,15}" placeholder="050-0000000">
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="instrument-interest">תחום עניין עיקרי</label>
+          <select class="field-input" id="instrument-interest" name="interest" required>
+            <option value="">בחרי תחום</option>
+            <option value="guitars">גיטרות</option>
+            <option value="keyboards">קלידים ופסנתרים</option>
+            <option value="drums">תופים וכלי הקשה</option>
+            <option value="sound">הגברה ואולפן</option>
+          </select>
+        </div>
+
+        <div class="field-group checkbox-group">
+          <input class="field-checkbox" id="accept-updates" name="acceptUpdates" type="checkbox" required>
+          <label class="field-label" for="accept-updates">אני מאשרת קבלת דיוור ועדכונים</label>
+        </div>
+
+        <div class="form-buttons">
+          <button class="btn-submit" type="submit">שליחה</button>
+          <button class="btn-reset" type="reset">איפוס</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <h2 class="footer-title">מידע ושירות לקוחות</h2>
+    <ul class="footer-links">
+      <li class="footer-item"><a class="footer-link" href="../index.html">עמוד הבית</a></li>
+      <li class="footer-item"><a class="footer-link" href="about.html">אודות כלי זמר</a></li>
+      <li class="footer-item"><a class="footer-link" href="guitars.html">גיטרות</a></li>
+    </ul>
+    <p class="footer-copy">כל הזכויות שמורות לכלי זמר בע"מ</p>
+  </footer>
+</body>
+</html>
