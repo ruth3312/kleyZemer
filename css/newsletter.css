@@ -1,3 +1,4 @@
+
 .newsletter-page .newsletter-main {
   color: #222222;
   max-width: 650px;
@@ -6,6 +7,7 @@
   display: block;
 }
 
+/*הטופס עצמו*/
 .newsletter-page .form-card {
   background-color: #ffffff;
   border-radius: 12px;
@@ -13,34 +15,40 @@
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
 
+/*כותרת "הרשמה לניוזלטר*/
 .newsletter-page .form-heading {
   font-size: 1.7rem;
   margin-bottom: 8px;
 }
 
+/*הטקסט "מלא את הפרטים..."*/
 .newsletter-page .form-desc {
   color: #444444;
   margin-bottom: 20px;
 }
 
+/*כל חלק הטופס שמקבל פרטים מהמשתמש*/
 .newsletter-page .signup-form {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
+/*איחוד של כותרת ושל תא קלט*/
 .newsletter-page .field-group {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
+/*שורת " אני מאשר.ת דיווחים*/
 .newsletter-page .checkbox-group {
   flex-direction: row;
   align-items: center;
   gap: 8px;
 }
 
+/*כל שורות הקלט טקסט*/
 .newsletter-page .field-input {
   width: 100%;
   padding: 11px 14px;
@@ -50,12 +58,14 @@
   font-size: 1rem;
 }
 
+/*הכפתורים אישור ואיפוס*/
 .newsletter-page .form-buttons {
   display: flex;
   gap: 12px;
   margin-top: 8px;
 }
 
+/*כפתור השליחה*/
 .newsletter-page .btn-submit {
   background-color: #d90429;
   color: #ffffff;
@@ -67,6 +77,7 @@
   cursor: pointer;
 }
 
+/*כפתור האיפוס*/
 .newsletter-page .btn-reset {
   background-color: #eeeeee;
   color: #222222;
@@ -77,7 +88,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 520px) {
   .newsletter-page .form-card {
     padding: 20px;
   }
@@ -85,4 +96,11 @@
   .newsletter-page .form-buttons {
     flex-direction: column;
   }
+}
+
+
+/*לדף האישור*/
+/*דורס את הגדרות הצבעים הרגילות עבור A P ו-H2 הנובעות מהINDEX.CSS ומגדיר אותן להיות שחורות*/
+.success-box{
+  color: #222222;
 }
