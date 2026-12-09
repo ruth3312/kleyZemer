@@ -1,29 +1,53 @@
 /* css/about.css */
-.about-page .about-main {
-  color: #222222;
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 0 20px;
+.about-main {
+  padding: 2% 1.5%;
+}
+
+/*חלק הכיתוב יחד עם התמונה*/
+.about-section {
+  display: flex;
+  align-items:flex-start; 
+  gap: 3%;               /* מרווח בין הטקסט לתמונה */
+}
+
+
+/*חלק הטקסט- הכותרת והמלל*/
+.about-content {
+  flex: 1.2;               /* נותן לטקסט מעט יותר רוחב מהתמונה */
+  line-height: 1.7;
+  color:#222222;
+}
+
+/*כותרת "אודות"*/
+.about-heading {
+  color: #b71c1c;         
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/*המלל*/
+.about-content p {
+  margin-bottom: 16px;
+}
+
+/*התמונה לצד הטקסט*/
+.about-img{
+  flex: 1;
+  margin: 30%, 0;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
   display: block;
+  border-radius: 4px;
 }
 
-.about-page .about-card {
-  background-color: #ffffff;
-  border-radius: 12px;
-  padding: 28px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
 
-.about-page .about-heading {
-  font-size: 1.8rem;
-}
 
-.about-page .about-list {
-  padding-right: 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+
+/* התאמה למובייל / מסכים קטנים - מעבר לתצוגה אנכית */
+@media (max-width: 1000px) {
+  .about-section {
+    flex-direction: column;
+  }
 }
