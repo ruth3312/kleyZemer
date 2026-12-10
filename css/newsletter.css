@@ -1,10 +1,10 @@
 
 .newsletter-page .newsletter-main {
   color: #222222;
-  max-width: 650px;
-  margin: 40px auto;
+  max-width: 50%;
+  margin: 3% auto;
   padding: 0 20px;
-  display: block;
+  
 }
 
 /*הטופס עצמו*/
@@ -63,6 +63,7 @@
   display: flex;
   gap: 12px;
   margin-top: 8px;
+  flex-direction: row;
 }
 
 /*כפתור השליחה*/
@@ -103,5 +104,5 @@
 /*דורס את הגדרות הצבעים הרגילות עבור A P ו-H2 הנובעות מהINDEX.CSS ומגדיר אותן להיות שחורות*/
 .success-box{
   color: #222222;
-  min-height: 300px;
+  min-height: 250px;
 }

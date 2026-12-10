@@ -1,6 +1,5 @@
 main {
   color: #222222;
-  display: block;
 }
 
 /*איחוד של הכיתוב יחד  עם כרטיסיות המוצרים*/
@@ -35,7 +34,7 @@ main section ul {
 .product-photo {
   width: 100%;
   height: 210px;
-  object-fit: cover;
+  object-fit:contain;
   display: block;
 }
 
